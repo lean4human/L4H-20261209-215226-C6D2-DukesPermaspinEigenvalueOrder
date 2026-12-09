@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-215226-C6D2-DukesPermaspinEigenvalueOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Consider the cubic in §4 for the transfer matrix of the one-dimensional 3-permaspin model in an external field, with the double Eulerian interaction statistic.\n\n$$\n\\begin{aligned}\nt_{c,d}(x)={}&x^3-(cd^2+c^2+2cd+c+1)x^2\\\\\n &-c(cd^3+3c^2d+cd^2+c^2+cd+c+3d+1)(d-1)x\\\\\n &+(d^2+4d+1)c^3(d+1)(d-1)^3 .\n\\end{aligned}\n$$\n\nFor every pair of positive real numbers $c,d$, is the real root set $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ nonempty and bounded above, with its supremum $\\lambda^*=\\sup S_{c,d}$ at least as large as both explicit eigenvalues $\\lambda_4=c(1-d)^2$ and $\\lambda_5=c(1-d^2)$?\n\nEquivalently, the comparison is\n\n$$\\max\\{\\lambda^*,\\lambda_4,\\lambda_5\\}=\\lambda^*\\,?$$",
+          "title": "Dukes's largest-eigenvalue question for the 1D 3-permaspin transfer matrix",
+          "value": "The comparison supplies the spectral ordering assumed in Proposition 3. It identifies which candidate controls the thermodynamic free-energy calculation."
+        },
+        "zh": {
+          "statement": "考虑论文第 4 节中，外场下一维三阶排列自旋模型采用双欧拉统计量时，其转移矩阵谱所对应的三次多项式。\n\n$$\n\\begin{aligned}\nt_{c,d}(x)={}&x^3-(cd^2+c^2+2cd+c+1)x^2\\\\\n &-c(cd^3+3c^2d+cd^2+c^2+cd+c+3d+1)(d-1)x\\\\\n &+(d^2+4d+1)c^3(d+1)(d-1)^3 .\n\\end{aligned}\n$$\n\n对任意正实数 $c,d$，实根集合 $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ 是否非空且有上界，并且它的上确界 $\\lambda^*=\\sup S_{c,d}$ 不小于两个显式特征值 $\\lambda_4=c(1-d)^2$ 与 $\\lambda_5=c(1-d^2)$？\n\n也就是说，是否有\n\n$$\\max\\{\\lambda^*,\\lambda_4,\\lambda_5\\}=\\lambda^*\\,?$$",
+          "title": "Dukes 的一维三阶排列自旋转移矩阵最大特征值问题",
+          "value": "该比较给出命题 3 所需的谱排序，确定了热力学极限下自由能计算所用的最大候选特征值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mark Dukes"
+        ],
+        "locator": "§4, p. 9, the displayed definition of t and the paragraph immediately before Proposition 3 beginning “Let λ* be the largest root”. The eigenvalue formulas are above that paragraph. Proposition 3 uses the ordering as a hypothesis, and Figure 1(a)–(b) on p. 10 gives numerical evidence.",
+        "path": "README.md",
+        "prior_credit": "Mark Dukes posed the comparison in §4 and reported numerical support in Figure 1. The cited TrureTuring declaration proves the registered algebraic statement for every positive real pair, including the nonemptiness and boundedness of the real root set.",
+        "revision": "317abf6fb2cf00e55c235c724ce777b521d9dfe0",
+        "sha256": "7a88395724997da1d4e29b6b57bdfe995df8c89e767fae2cee44fa222d58b22c"
+      },
+      "state": "preparing",
+      "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
+    }
+  }
 }
