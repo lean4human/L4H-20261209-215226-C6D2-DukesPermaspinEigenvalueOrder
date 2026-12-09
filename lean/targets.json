@@ -24,6 +24,30 @@
           "value": "该比较给出命题 3 所需的谱排序，确定了热力学极限下自由能计算所用的最大候选特征值。"
         }
       },
+      "review": {
+        "boundary_cases": "At d=1 the cubic becomes x^2(x−(c^2+4c+1)) and both explicit expressions vanish. This specialization lies inside the positive parameter domain and includes a repeated root.",
+        "correspondence": {
+          "conclusion": "The Lean result requires a nonempty bounded-above real root set and says that the nested maximum of its supremum and the two explicit candidates equals that supremum.",
+          "correspondence": "The bilingual cubic, zero-set and maximum formulas agree with the frozen polynomial coefficients, evaluation predicate, sSup and nested max. The last equality gives both of the stated weak inequalities.",
+          "definitions": "The real zero set of the displayed monic cubic supplies the supremum lambda star. Its nonemptiness and finiteness identify that supremum with the greatest real root.",
+          "hypotheses": "The frozen Lean proposition guards two real parameters by 0<c and 0<d. With s_max=4, the page 8 substitutions give exp(−beta H) and exp(−beta J), so positive J and beta give 0<d<1. Page 9 prints exp(−2 beta H) and exp(−2 beta J) in Proposition 3.",
+          "reviewer": "site-review-JYdwUXm9ur-mXxq7tkG_E1yLv2hW-pSfwktkQGsztzU",
+          "scope": "The registered statement concerns the displayed cubic and two explicit candidates throughout the positive real quadrant. Proposition 3 uses the ordering as its hypothesis for a further free-energy statement.",
+          "source_statement": "Dukes, Section 4, page 9, displays t and both explicit eigenvalues and asks which of the three candidates is largest immediately before Proposition 3."
+        },
+        "dependencies": "The reading uses the statistic and normalization on pages 4 and 8 and the explicit formulas on page 9. Lean uses real polynomial evaluation, sSup and max. The pinned upstream result has the same proposition after unfolding the three definitions.",
+        "domains": "Both parameters and the root variable are real. The positivity conditions allow each of 0<d<1, d=1 and d>1. The two coordinate axes and negative parameters lie outside the registered domain.",
+        "evidence": {
+          "audit_sha256": "8d8a49e24f55fc725847daebac2ea5b9d44eb9dc1438a922761d54405275e7b4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "54ebaab371099959b677d98d948906ed8f134fb3042b8dd9e5aa73fe8b80e254"
+        },
+        "nonvacuity": "Taking c=d=1 gives the real root set {0,6}; the supremum is six and the two explicit values are zero. The general target carries the real root-set conditions as conjuncts.",
+        "preparer": "site-publication-c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
+        "reviewer": "site-review-JYdwUXm9ur-mXxq7tkG_E1yLv2hW-pSfwktkQGsztzU",
+        "source_sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848",
+        "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
+      },
       "source": {
         "authors": [
           "Mark Dukes"
@@ -34,7 +58,7 @@
         "revision": "c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
         "sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
     }
   }
