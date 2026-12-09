@@ -31,8 +31,8 @@
         "locator": "§4, p. 9, the displayed definition of t and the paragraph immediately before Proposition 3 beginning “Let λ* be the largest root”. The eigenvalue formulas are above that paragraph. Proposition 3 uses the ordering as a hypothesis, and Figure 1(a)–(b) on p. 10 gives numerical evidence.",
         "path": "README.md",
         "prior_credit": "Mark Dukes posed the comparison in §4 and reported numerical support in Figure 1. The cited TrureTuring declaration proves the registered algebraic statement for every positive real pair, including the nonemptiness and boundedness of the real root set.",
-        "revision": "317abf6fb2cf00e55c235c724ce777b521d9dfe0",
-        "sha256": "7a88395724997da1d4e29b6b57bdfe995df8c89e767fae2cee44fa222d58b22c"
+        "revision": "c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
+        "sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848"
       },
       "state": "preparing",
       "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
