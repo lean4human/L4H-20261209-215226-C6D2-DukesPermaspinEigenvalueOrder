@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The strict positivity guards exclude the axes. The domain includes d=1 as well as both intervals 0<d<1 and d>1.",
+      "clause": "positive-real-domain",
+      "conclusion": "For each pair satisfying the two guards, the target asks for a nonempty bounded real root set and the maximum identity.",
+      "definitions": "Page 9 uses c=a^4 and d=b^2. The archived algebraic reading and the Lean target take the resulting positive parameters as inputs.",
+      "dependencies": "Page 4 gives the statistic maximum and page 8 gives the normalization. The quantified Lean statement takes c and d directly.",
+      "hypotheses": "The frozen assumptions give c>0 and d>0. They derive 0<d<1 under positive J and beta as context for the ferromagnetic model.",
+      "nonvacuity": "The admissible choice c=d=1 gives t(x)=x^2(x-6), a concrete instance with real roots at zero and six.",
+      "quantifiers": "Lean quantifies universally over two real parameters, c and d, and introduces a strict positivity premise for each.",
+      "scope_and_credit": "Dukes poses the spectral comparison on page 9. The pinned TrureTuring claim supplies the registered all-positive algebraic reading.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At d=1 the factors d−1 remove the linear and constant terms, leaving a monic cubic with zero and c^2+4c+1 as its real roots.",
+      "clause": "printed-monic-cubic",
+      "conclusion": "The definition supplies the polynomial evaluated at real x in the root-set conditions and in the supremum expression.",
+      "definitions": "The frozen aligned display and the page 9 display of t match the Lean polynomial's leading, quadratic, linear and constant coefficients.",
+      "dependencies": "The coefficients use real arithmetic and Mathlib's C and X constructors. The exact source anchor is the single displayed cubic t.",
+      "hypotheses": "The leading coefficient is one independently of parameter values. Positivity enters through the proposition using this definition.",
+      "nonvacuity": "At c=d=1 the polynomial specializes to x^3−6x^2. Its leading term exhibits a genuine cubic even at this admissible boundary.",
+      "quantifiers": "The polynomial definition accepts any real c and d. The proposition uses its specialization at every admissible positive pair.",
+      "scope_and_credit": "Dukes's separate definition of t on page 9 fixes the expression. Polynomial evaluation and comparison constitute the registered Lean statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The comprehension counts a repeated root as a set element. At d=1, the multiple zero coexists with the positive largest root.",
+      "clause": "real-root-set-and-supremum",
+      "conclusion": "The same supremum occurs inside the nested maximum and on its right-hand side, matching lambda star in the frozen statement.",
+      "definitions": "The notation S names the zero set of t over the reals. Lean uses the supremum of this set for the quantity called largestRoot.",
+      "dependencies": "Mathlib provides real polynomial evaluation and sSup. The nonzero leading coefficient gives finiteness and the conclusion supplies nonemptiness.",
+      "hypotheses": "The proposition explicitly requires the real zero set to be nonempty and bounded above for each positive pair.",
+      "nonvacuity": "At c=d=1 the real zero set is {0,6}, so its supremum is six. The monic cubic has a finite real zero set at each parameter pair.",
+      "quantifiers": "At each admissible parameter pair, the set comprehension ranges over real x and tests the same cubic equation at x.",
+      "scope_and_credit": "Page 9 calls lambda star the largest root. For this finite nonempty real root set the supremum represents that same value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated roots and a zero root are allowed. At d=1 the polynomial has zero as a root and still has a positive greatest root.",
+      "clause": "root-set-existence-and-bound",
+      "conclusion": "The first two conjuncts supply the root-set conditions stated in each language and support the usual interpretation of the supremum.",
+      "definitions": "Both conjuncts refer to the identical set of real x with cubic evaluation zero, which is the set used to define largestRoot.",
+      "dependencies": "These obligations concern the evaluated nonzero cubic in the reals. They accord with its odd degree and real coefficients.",
+      "hypotheses": "Only c>0 and d>0 are premises. Nonemptiness and boundedness appear in the result of the implication.",
+      "nonvacuity": "A real monic cubic has opposite limiting signs at the two infinities and a finite zero set. At c=d=1 the set is explicitly {0,6}.",
+      "quantifiers": "For every positive real parameter pair, Nonempty requires a real root witness and BddAbove requires a real upper bound for the full set.",
+      "scope_and_credit": "The root-set obligations articulate the existence implicit in Dukes's largest-root wording and are included in the pinned upstream claim.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At d=1 both expressions are zero. At d>1 the first is positive and the second is negative for c>0.",
+      "clause": "two-explicit-candidates",
+      "conclusion": "The nested max contains one occurrence of each displayed candidate, which pairs their comparison against the same supremum.",
+      "definitions": "The first expression squares 1−d. The second squares d within 1−d^2. The Lean parentheses preserve this distinction.",
+      "dependencies": "The inputs are the two explicit expressions identified as eigenvalues immediately above the displayed t on page 9.",
+      "hypotheses": "The common positive parameter guards apply to both expressions across the ferromagnetic interval and the wider algebraic domain.",
+      "nonvacuity": "At c=1,d=2 the candidates are respectively 1 and −3. Their different values illustrate the significance of the two placements of the square.",
+      "quantifiers": "Both candidate expressions are evaluated at the same universally quantified c and d as the cubic root set.",
+      "scope_and_credit": "The expressions and their spectral identification come from Dukes. TrureTuring proves the resulting comparison of real quantities.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality allows ties by its form and applies at d=1. At that specialization the positive root is compared with two zeros.",
+      "clause": "weak-largest-candidate-comparison",
+      "conclusion": "The equality is equivalent to lambda star being at least each explicit candidate. The non-strict order matches the frozen question.",
+      "definitions": "The nested max is the maximum of the three reals already defined in the statement, with lambda star one of those entries.",
+      "dependencies": "The identity uses real max and the same sSup definition. The paper applies this identity as the hypothesis of Proposition 3.",
+      "hypotheses": "The comparison uses the strictly positive parameter guards and accompanies the two root-set conclusions in the same proposition.",
+      "nonvacuity": "At c=d=1 the comparison evaluates to max(max(6,0),0)=6, alongside the nonempty bounded root set.",
+      "quantifiers": "The maximum equality holds pointwise for every positive real c,d, using the supremum of the corresponding real root set.",
+      "scope_and_credit": "Dukes reports numerical support on page 9 and in Figure 1. The fixed TrureTuring result proves the registered weak maximum identity.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "54ebaab371099959b677d98d948906ed8f134fb3042b8dd9e5aa73fe8b80e254",
+  "repository": "lean4human/L4H-20261209-215226-C6D2-DukesPermaspinEigenvalueOrder",
+  "reviewer_operation": "site-review-JYdwUXm9ur-mXxq7tkG_E1yLv2hW-pSfwktkQGsztzU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six clauses cover the positive real guards, all coefficients of the printed cubic, its real zero set and supremum, the two root-set obligations, both explicit candidates, and the weak maximum equality. The bilingual assumptions faithfully give the page 4 statistic maximum, the page 8 normalization, the separate printed page 9 exponent expressions and the ferromagnetic interval within the registered domain. Proposition 3 uses the ordering as a premise.",
+  "source_digest": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848",
+  "target_id": "proposition"
+}

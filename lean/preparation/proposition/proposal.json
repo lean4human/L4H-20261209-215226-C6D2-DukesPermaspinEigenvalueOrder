@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The algebraic target quantifies over all real $c>0$ and $d>0$.",
+      "id": "positive-real-domain",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ c d : ℝ, 0 < c → 0 < d →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\n\\begin{aligned}\nt_{c,d}(x)={}&x^3-(cd^2+c^2+2cd+c+1)x^2\\\\\n &-c(cd^3+3c^2d+cd^2+c^2+cd+c+3d+1)(d-1)x\\\\\n &+(d^2+4d+1)c^3(d+1)(d-1)^3 .\n\\end{aligned}\n$$",
+      "id": "printed-monic-cubic",
+      "lean_fragment": "noncomputable def DukesPermaspin.cubic (c d : ℝ) : Polynomial ℝ :=\n  C 1 * X ^ 3 + C (-(c * d ^ 2 + c ^ 2 + 2 * c * d + c + 1)) * X ^ 2 +\n    C (-(c * (c * d ^ 3 + 3 * c ^ 2 * d + c * d ^ 2 + c ^ 2 + c * d + c +\n      3 * d + 1) * (d - 1))) * X +\n    C ((d ^ 2 + 4 * d + 1) * c ^ 3 * (d + 1) * (d - 1) ^ 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the real root set $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ nonempty and bounded above, with its supremum $\\lambda^*=\\sup S_{c,d}$",
+      "id": "real-root-set-and-supremum",
+      "lean_fragment": "noncomputable def DukesPermaspin.largestRoot (c d : ℝ) : ℝ :=\n  sSup {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the real root set $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ nonempty and bounded above",
+      "id": "root-set-existence-and-bound",
+      "lean_fragment": "    {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0}.Nonempty ∧\n    BddAbove {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0} ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\lambda_4=c(1-d)^2$ and $\\lambda_5=c(1-d^2)$",
+      "id": "two-explicit-candidates",
+      "lean_fragment": "    max (max (DukesPermaspin.largestRoot c d) (c * (1 - d) ^ 2))\n      (c * (1 - d ^ 2)) = DukesPermaspin.largestRoot c d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\\max\\{\\lambda^*,\\lambda_4,\\lambda_5\\}=\\lambda^*\\,?$$",
+      "id": "weak-largest-candidate-comparison",
+      "lean_fragment": "    max (max (DukesPermaspin.largestRoot c d) (c * (1 - d) ^ 2))\n      (c * (1 - d ^ 2)) = DukesPermaspin.largestRoot c d",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
+  "reading": {
+    "en": {
+      "contribution": "The registered algebraic question asks for existence and boundedness of the real roots of the displayed monic cubic and for their supremum to dominate the two explicit candidates for every positive real pair.",
+      "credit": "Mark Dukes posed the comparison in Section 4 and gave numerical evidence in Figure 1. The pinned TrureTuring declaration proves the registered positive-parameter statement.",
+      "motivation": "In the one-dimensional 3-permaspin model in an external field, the ordering identifies the largest transfer-matrix eigenvalue candidate used in the paper's free-energy analysis.",
+      "statement": "Consider the cubic in §4 for the transfer matrix of the one-dimensional 3-permaspin model in an external field, with the double Eulerian interaction statistic.\n\n$$\n\\begin{aligned}\nt_{c,d}(x)={}&x^3-(cd^2+c^2+2cd+c+1)x^2\\\\\n &-c(cd^3+3c^2d+cd^2+c^2+cd+c+3d+1)(d-1)x\\\\\n &+(d^2+4d+1)c^3(d+1)(d-1)^3 .\n\\end{aligned}\n$$\n\nFor every pair of positive real numbers $c,d$, is the real root set $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ nonempty and bounded above, with its supremum $\\lambda^*=\\sup S_{c,d}$ at least as large as both explicit eigenvalues $\\lambda_4=c(1-d)^2$ and $\\lambda_5=c(1-d^2)$?\n\nEquivalently, the comparison is\n\n$$\\max\\{\\lambda^*,\\lambda_4,\\lambda_5\\}=\\lambda^*\\,?$$",
+      "title": "Dukes's largest-eigenvalue question for the 1D 3-permaspin transfer matrix"
+    },
+    "zh": {
+      "contribution": "登记的代数问题要求对任意正实参数，证明所列首一三次式的实根集合非空且有上界，并且其上确界不小于两个显式候选值。",
+      "credit": "Mark Dukes 在第 4 节提出该比较并在图 1 给出数值证据。所引 TrureTuring 固定声明证明了登记的全正实参数命题。",
+      "motivation": "外场下一维三阶排列自旋模型的转移矩阵有三个待比较的候选值。这一排序给出论文命题 3 计算自由能时采用的最大候选值。",
+      "statement": "考虑论文第 4 节中，外场下一维三阶排列自旋模型采用双欧拉统计量时，其转移矩阵谱所对应的三次多项式。\n\n$$\n\\begin{aligned}\nt_{c,d}(x)={}&x^3-(cd^2+c^2+2cd+c+1)x^2\\\\\n &-c(cd^3+3c^2d+cd^2+c^2+cd+c+3d+1)(d-1)x\\\\\n &+(d^2+4d+1)c^3(d+1)(d-1)^3 .\n\\end{aligned}\n$$\n\n对任意正实数 $c,d$，实根集合 $S_{c,d}=\\{x\\in\\mathbb{R}:t_{c,d}(x)=0\\}$ 是否非空且有上界，并且它的上确界 $\\lambda^*=\\sup S_{c,d}$ 不小于两个显式特征值 $\\lambda_4=c(1-d)^2$ 与 $\\lambda_5=c(1-d^2)$？\n\n也就是说，是否有\n\n$$\\max\\{\\lambda^*,\\lambda_4,\\lambda_5\\}=\\lambda^*\\,?$$",
+      "title": "Dukes 的一维三阶排列自旋转移矩阵最大特征值问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-215226-C6D2-DukesPermaspinEigenvalueOrder",
+  "review_scope": {
+    "boundary_cases": "At d=1 the cubic becomes x^2(x−(c^2+4c+1)) and both explicit expressions vanish. This specialization lies inside the positive parameter domain and includes a repeated root.",
+    "correspondence": {
+      "conclusion": "The Lean result requires a nonempty bounded-above real root set and says that the nested maximum of its supremum and the two explicit candidates equals that supremum.",
+      "correspondence": "The bilingual cubic, zero-set and maximum formulas agree with the frozen polynomial coefficients, evaluation predicate, sSup and nested max. The last equality gives both of the stated weak inequalities.",
+      "definitions": "The real zero set of the displayed monic cubic supplies the supremum lambda star. Its nonemptiness and finiteness identify that supremum with the greatest real root.",
+      "hypotheses": "The frozen Lean proposition guards two real parameters by 0<c and 0<d. With s_max=4, the page 8 substitutions give exp(−beta H) and exp(−beta J), so positive J and beta give 0<d<1. Page 9 prints exp(−2 beta H) and exp(−2 beta J) in Proposition 3.",
+      "reviewer": "site-review-JYdwUXm9ur-mXxq7tkG_E1yLv2hW-pSfwktkQGsztzU",
+      "scope": "The registered statement concerns the displayed cubic and two explicit candidates throughout the positive real quadrant. Proposition 3 uses the ordering as its hypothesis for a further free-energy statement.",
+      "source_statement": "Dukes, Section 4, page 9, displays t and both explicit eigenvalues and asks which of the three candidates is largest immediately before Proposition 3."
+    },
+    "dependencies": "The reading uses the statistic and normalization on pages 4 and 8 and the explicit formulas on page 9. Lean uses real polynomial evaluation, sSup and max. The pinned upstream result has the same proposition after unfolding the three definitions.",
+    "domains": "Both parameters and the root variable are real. The positivity conditions allow each of 0<d<1, d=1 and d>1. The two coordinate axes and negative parameters lie outside the registered domain.",
+    "nonvacuity": "Taking c=d=1 gives the real root set {0,6}; the supremum is six and the two explicit values are zero. The general target carries the real root-set conditions as conjuncts.",
+    "preparer": "site-publication-c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
+    "reviewer": "site-review-JYdwUXm9ur-mXxq7tkG_E1yLv2hW-pSfwktkQGsztzU",
+    "source_sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848",
+    "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Mark Dukes"
+    ],
+    "locator": "§4, p. 9, the displayed definition of t and the paragraph immediately before Proposition 3 beginning “Let λ* be the largest root”. The eigenvalue formulas are above that paragraph. Proposition 3 uses the ordering as a hypothesis, and Figure 1(a)–(b) on p. 10 gives numerical evidence.",
+    "path": "README.md",
+    "prior_credit": "Mark Dukes posed the comparison in §4 and reported numerical support in Figure 1. The cited TrureTuring declaration proves the registered algebraic statement for every positive real pair, including the nonemptiness and boundedness of the real root set.",
+    "revision": "c76fc48f43e7000015f8cee0dc803bd26fb3c9c3",
+    "sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848"
+  },
+  "source_digest": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848",
+  "sources": {
+    "README.md": {
+      "sha256": "e17eb8e827de5348189bb856bfa39b7d6924eb606dc922f80a56a6faf9809848"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Polynomial.Basic\nimport Mathlib.Topology.Algebra.Polynomial\n\nopen Polynomial\n\n/-- The cubic printed in §4 of Dukes's paper. -/\nnoncomputable def DukesPermaspin.cubic (c d : ℝ) : Polynomial ℝ :=\n  C 1 * X ^ 3 + C (-(c * d ^ 2 + c ^ 2 + 2 * c * d + c + 1)) * X ^ 2 +\n    C (-(c * (c * d ^ 3 + 3 * c ^ 2 * d + c * d ^ 2 + c ^ 2 + c * d + c +\n      3 * d + 1) * (d - 1))) * X +\n    C ((d ^ 2 + 4 * d + 1) * c ^ 3 * (d + 1) * (d - 1) ^ 3)\n\n/-- The supremum of the real roots of the cubic. -/\nnoncomputable def DukesPermaspin.largestRoot (c d : ℝ) : ℝ :=\n  sSup {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0}\n\n/-- The largest-root comparison in §4, on the positive algebraic parameter domain. -/\ndef wishpool_target_prop : Prop :=\n  ∀ c d : ℝ, 0 < c → 0 < d →\n    {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0}.Nonempty ∧\n    BddAbove {x : ℝ | (DukesPermaspin.cubic c d).eval x = 0} ∧\n    max (max (DukesPermaspin.largestRoot c d) (c * (1 - d) ^ 2))\n      (c * (1 - d ^ 2)) = DukesPermaspin.largestRoot c d\n",
+    "state": "preparing",
+    "target_digest": "6bc8ee5f72ba9273ce870a2d2f5fbcd621c3185f9f3f71d0b4c262daadd5f9fe"
+  },
+  "target_id": "proposition"
+}
